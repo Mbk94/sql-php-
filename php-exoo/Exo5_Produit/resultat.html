@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Exercice 5 — Résultat</title>
+</head>
+<body>
+  <h1>Produit choisi</h1>
+  <p id="out"></p>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const err = p.get('error');
+    const produit = p.get('produit');
+    const prix = p.get('prix');
+    if (err) {
+      document.getElementById('out').textContent = err;
+    } else if (produit && prix) {
+      document.getElementById('out').textContent = `Vous avez choisi: ${produit} pour ${prix} €`;
+    } else {
+      document.getElementById('out').textContent = "Paramètres manquants.";
+    }
+  </script>
+</body>
+</html>

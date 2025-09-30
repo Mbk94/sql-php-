@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Srisakdi:wght@400;700&display=swap");
+* {
+  font-family: "Srisakdi", system-ui;
+  /* margin: 0;  */
+  padding: 0;
+  /* background-color: #a9f0d1; */
+}
+body {
+  background-color: #a9f0d1;
+}
+.container {
+  background-image: url(../img/bg.jpg);
+  width: 50%;
+  margin: 0 auto;
+}
+.menu {
+  background: #fff;
+  border: 2px solid #6c9986;
+  border-radius: 10px;
+
+  margin: 15px;
+  width: 350px;
+  box-shadow: 2px 2px 5px;
+}
+.menu img {
+  width: 100%;
+  display: block;
+  height: 30vh;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  max-width: 100%;
+}
+
+.formule {
+  display: flex;
+  justify-content: space-around;
+}
+h2 {
+  text-align: center;
+}
+h1 {
+  margin: 10px;
+}
+.tex {
+  text-align: end;
+}
+.btn {
+  display: block;
+  margin: auto;
+  padding: 10px;
+  width: 280px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+}
+.rome {
+  background-color: rgb(71, 71, 235);
+}
+.newyork {
+  background-color: red;
+}
+.delhi {
+  background-color: yellow;
+  color: black;
+}
+.hanoi {
+  background-color: rgba(19, 132, 224, 0.945);
+}
+.i{
+    width: 40%;
+   padding: 125px;
+   margin-left: 135px;
+}
+.bt{
+    padding: 10px 20px;
+    /* margin-top: 20px; */
+    background-color: green;
+    color: #fafafa;
+    border: 2px solid;
+    border-radius: 5px;
+    transition: all 0.3s;
+    text-decoration: none;
+    text-align: center;
+}
+.bt a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}
+
+.placement{
+    display: flex;
+   justify-content: space-around;
+   background-color: white;
+}
+.tr{
+    height: 100vh;
+}
+.h22{
+    background-color: #49dfa0;
+    color: #065031;
+  
+}

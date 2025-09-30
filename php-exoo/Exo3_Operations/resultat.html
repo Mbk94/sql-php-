@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Exercice 3 — Résultat</title>
+</head>
+<body>
+  <h1>Résultat</h1>
+  <p id="out"></p>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const err = p.get('error');
+    const res = p.get('resultat');
+    const a = p.get('a'), b = p.get('b'), op = p.get('op');
+    if (err) {
+      document.getElementById('out').textContent = err;
+    } else if (res !== null) {
+      document.getElementById('out').textContent = `${a} ${op} ${b} = ${res}`;
+    } else {
+      document.getElementById('out').textContent = "Paramètres manquants.";
+    }
+  </script>
+</body>
+</html>

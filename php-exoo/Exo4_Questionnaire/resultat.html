@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Exercice 4 — Résultat</title>
+</head>
+<body>
+  <h1>Bienvenue</h1>
+  <p id="out"></p>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const err = p.get('error');
+    const nom = p.get('nom');
+    const ville = p.get('ville');
+    if (err) {
+      document.getElementById('out').textContent = err;
+    } else if (nom && ville) {
+      document.getElementById('out').textContent = `Bienvenue ${nom} de ${ville}`;
+    } else {
+      document.getElementById('out').textContent = "Paramètres manquants.";
+    }
+  </script>
+</body>
+</html>
